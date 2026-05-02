@@ -1,0 +1,114 @@
+/* ================= GLOBAL ================= */
+body {
+    background-color: #0b1220;
+    color: #e5e7eb;
+    font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+.block-container {
+    padding-top: 1.5rem;
+}
+
+/* ================= HEADER ================= */
+.main-title {
+    font-size: 2.8rem;
+    font-weight: 700;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.sub-title {
+    text-align: center;
+    color: #9ca3af;
+    margin-bottom: 2rem;
+}
+
+/* ================= SECTIONS ================= */
+.section {
+    background: #111827;
+    padding: 1.5rem;
+    border-radius: 18px;
+    margin-bottom: 2rem;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+/* ================= CARDS GRID ================= */
+.card {
+    background: #1f2937;
+    border-radius: 14px;
+    overflow: hidden;
+    transition: all 0.25s ease;
+    border: 1px solid rgba(255,255,255,0.05);
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #38bdf8;
+    box-shadow: 0 18px 35px rgba(56,189,248,0.15);
+}
+
+/* ================= POSTER ================= */
+.poster {
+    height: 170px;
+    background: linear-gradient(145deg, #0f172a, #020617);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 0.8rem;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 600;
+}
+
+/* ================= CARD BODY ================= */
+.card-body {
+    padding: 0.7rem;
+    font-size: 0.82rem;
+    color: #e5e7eb;
+}
+
+/* ================= BADGES ================= */
+.badge {
+    display: inline-block;
+    margin-top: 0.35rem;
+    margin-right: 0.3rem;
+    background: rgba(56,189,248,0.15);
+    color: #38bdf8;
+    padding: 0.18rem 0.55rem;
+    border-radius: 999px;
+    font-size: 0.65rem;
+    font-weight: 600;
+}
+
+/* ================= SIDEBAR ================= */
+section[data-testid="stSidebar"] {
+    background: #020617;
+    border-right: 1px solid rgba(255,255,255,0.05);
+}
+
+/* ================= INPUTS ================= */
+input, textarea {
+    background-color: #020617 !important;
+    color: #e5e7eb !important;
+    border-radius: 8px !important;
+}
+
+/* ================= BUTTON ================= */
+button {
+    background: linear-gradient(135deg, #38bdf8, #0ea5e9) !important;
+    color: #020617 !important;
+    border-radius: 10px !important;
+    font-weight: 600 !important;
+    border: none !important;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.poster-img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 16px 16px 0 0;
+}
